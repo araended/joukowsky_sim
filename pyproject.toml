@@ -1,0 +1,16 @@
+[project]
+name = "joukowsky-airfoil-simulator"
+version = "1.0.0"
+description = "Complex-analysis and potential-flow Joukowsky airfoil experiments"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+    "pandas>=2.1",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+
